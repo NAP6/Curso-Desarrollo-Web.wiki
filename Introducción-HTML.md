@@ -2,6 +2,8 @@
 
 HTML es el lenguaje de marcado estándar para crear páginas Web.
 
+***
+
 ## ¿Qué es HTML?
 
 * HTML significa Hyper Text Markup Language (Lenguaje de marcado de hipertexto)
@@ -51,5 +53,33 @@ Un elemento HTML se define mediante una etiqueta de inicio, algo de contenido y 
 | `<p>`           |  Parrafo |         `<p>` |
 | `<br>`          |   Nada   |          Nada |
 
-> [!NOTE]
-> Algunos elementos HTML no tienen contenido (como el elemento <br>). Estos elementos se denominan elementos vacíos. ¡Los elementos vacíos no tienen una etiqueta final!
+> **Nota:** Algunos elementos HTML no tienen contenido (como el elemento `<br>`). Estos elementos se denominan elementos vacíos. ¡Los elementos vacíos no tienen una etiqueta final!
+
+## HTML anidado
+
+Los elementos HTML se pueden anidar (esto significa que los elementos pueden contener otros elementos).
+
+Todos los documentos HTML constan de elementos HTML anidados.
+
+## Etiqueta final
+
+Algunos elementos HTML se mostrarán correctamente, incluso si olvida la etiqueta final, sin embargo, ¡nunca confíes en esto! ¡Pueden producirse resultados y errores inesperados si olvida la etiqueta final!
+
+```
+<p> Parrafo numero 1
+<p> Parrafo numero 2
+```
+
+## Elementos Vacios
+
+Los elementos HTML sin contenido se denominan elementos vacíos.
+
+La etiqueta `<br>` define un salto de línea y es un elemento vacío sin una etiqueta de cierre: 
+
+```
+<p>Este es un <br> parrafo con salto de linea.</p>
+```
+
+## No se distinguen las mayusculas de minusculas
+
+HTML no distinge enre <H1> y <h1>
