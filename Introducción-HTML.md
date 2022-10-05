@@ -82,4 +82,4 @@ La etiqueta `<br>` define un salto de línea y es un elemento vacío sin una eti
 
 ## No se distinguen las mayusculas de minusculas
 
-HTML no distinge enre <H1> y <h1>
+HTML no distinge enre `<H1>` y `<h1>`
