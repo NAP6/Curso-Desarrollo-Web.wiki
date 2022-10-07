@@ -28,7 +28,7 @@ HTML es el lenguaje de marcado estándar para crear páginas Web.
 </html>
 ```
 
-#### Explicacion del codigo
+#### Explicación del código
 
 * La declaración define que este documento es un documento HTML5 `<!DOCTYPE html>`
 * El elemento es el elemento raíz de una página HTML `<html>`
@@ -66,18 +66,18 @@ Todos los documentos HTML constan de elementos HTML anidados.
 Algunos elementos HTML se mostrarán correctamente, incluso si olvida la etiqueta final, sin embargo, ¡nunca confíes en esto! ¡Pueden producirse resultados y errores inesperados si olvida la etiqueta final!
 
 ```
-<p> Parrafo numero 1
-<p> Parrafo numero 2
+<p> Párrafo número 1
+<p> Párrafo número 2
 ```
 
-## Elementos Vacios
+## Elementos Vacíos
 
 Los elementos HTML sin contenido se denominan elementos vacíos.
 
 La etiqueta `<br>` define un salto de línea y es un elemento vacío sin una etiqueta de cierre: 
 
 ```
-<p>Este es un <br> parrafo con salto de linea.</p>
+<p>Este es un <br> párrafo con salto de línea.</p>
 ```
 
 ## No se distinguen las mayusculas de minusculas
