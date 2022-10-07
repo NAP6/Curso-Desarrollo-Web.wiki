@@ -89,25 +89,25 @@ HTML no distinge enre `<H1>` y `<h1>`
 
 ## Ejemplos básicos de HTML
 
-En esta seccion se mostraran algunos ejemplos basicos de HTML y algunas de las etiqueitas mas usadas.
+En esta sección se mostrarán algunos ejemplos básicos de HTML y algunas de las etiquetas más usadas.
 
-Para esta seccion es importante que tomes en cuenta que no importa si no conoces las etiquetas aun, estas las veremos a detalle mas adelante.
+Para esta sección es importante que tomes en cuenta que no importa si no conoces las etiquetas aun, estas las veremos a detalle más adelante.
 
 ### Encabezados
 
-Los encabezados en HTML se definen con las etiqutas que van de `<h1>` hasta la `<h6>`.
+Los encabezados en HTML se definen con las etiquetas que van de `<h1>` hasta la `<h6>`.
 
-En esta logica `<h1>` represetna el titulo mas grande, y `<h6>` el mas pequeño.
+En esta lógica `<h1>` representa el título más grande, y `<h6>` el más pequeño.
 
 ```
-<h1>Titulo 1</h1>
-<h2>Titulo 2</2>
-<h3>Titlulo 3</3>
+<h1>Título 1</h1>
+<h2>Título 2</2>
+<h3>Títlulo 3</3>
 ```
 
 ### Párrafos
 
-Los párrafos HTML se defienen con la etiqueta `<p>`
+Los párrafos HTML se definen con la etiqueta `<p>`
 
 ```
 <p>Parrafo numero 1</p>
@@ -118,15 +118,15 @@ Los párrafos HTML se defienen con la etiqueta `<p>`
 
 Los enlaces en HTML se son representados por la etiqueta `<a>`.
 
-En esta etiqueta el link del vinculo se especifica en el atributo `href`. No te preocupes pr entender ahora mismo que es un atributo, lo veremos en detalle mas adelante. Por ahora solo debemos entender, que estos permiten proporcionar informacion adicional a los elementos.
+En esta etiqueta el link del vínculo se especifica en el atributo `href`. No te preocupes por no entender ahora mismo que es un atributo, lo veremos en detalle más adelante. Por ahora solo debemos entender, que estos permiten proporcionar información adicional a los elementos.
 
 ```
 <a href="https://github.com/NAP6/Curso-Desarrollo-Web">Curso de desarrollo web</a>
 ```
 
-### Imagenes
+### Imágenes
 
-Las imagenes en Html se definen con la etiqueta `<img>` y sus atributos mas importantes:
+Las imagenes en Html se definen con la etiqueta `<img>` y sus atributos más importantes:
 
 - **src:** El origen del archivo.
 - **alt:** El texto alternativo, en caso de no poder cargar la imagen.
@@ -139,7 +139,7 @@ Las imagenes en Html se definen con la etiqueta `<img>` y sus atributos mas impo
 
 ### Texto Importante
 
-El texto con una fuerte importancia se define con la etiqueta `<strong>`, y su contenido es tipicametne desplegado en negrita.
+El texto con una fuerte importancia se define con la etiqueta `<strong>`, y su contenido es típicamente desplegado en negrita.
 
 ```
 <p>En este texto lo <strong>importante</strong> es que se entienda</p>
@@ -147,21 +147,21 @@ El texto con una fuerte importancia se define con la etiqueta `<strong>`, y su c
 
 ### Tablas
 
-Este es un elemento HTML un tanto mas complejo que los anteriores, y lo veremos mas a profundidad en el futuro. Pero para que seas capaz de empezar a utilizarlo veremos sus componentes basicos.
+Este es un elemento HTML un tanto más complejo que los anteriores, y lo veremos más a profundidad en el futuro. Pero para que seas capaz de empezar a utilizarlo veremos sus componentes basicos.
 
-Una tabla en html esta compusta por 3 etiquetas basicas:
+Una tabla en html esta compuesta por 3 etiquetas básicas:
 - `<table>`: que define la tabla.
 - `<tr>`: Que define una fila.
 - `<td>`: Que define una celda de la tabla.
 
-A continuancion podemos ver un ejemplo:
+A continuanción podemos ver un ejemplo:
 
 ```
 <table>
   <tr>
     <th>ID</th>
     <th>Nombre</th>
-    <th>Telefono</th>
+    <th>Teléfono</th>
   </tr>
   <tr>
     <td>1</td>
