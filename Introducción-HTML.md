@@ -83,3 +83,95 @@ La etiqueta `<br>` define un salto de línea y es un elemento vacío sin una eti
 ## No se distinguen las mayusculas de minusculas
 
 HTML no distinge enre `<H1>` y `<h1>`
+
+
+***
+
+## Ejemplos básicos de HTML
+
+En esta seccion se mostraran algunos ejemplos basicos de HTML y algunas de las etiqueitas mas usadas.
+
+Para esta seccion es importante que tomes en cuenta que no importa si no conoces las etiquetas aun, estas las veremos a detalle mas adelante.
+
+### Encabezados
+
+Los encabezados en HTML se definen con las etiqutas que van de `<h1>` hasta la `<h6>`.
+
+En esta logica `<h1>` represetna el titulo mas grande, y `<h6>` el mas pequeño.
+
+```
+<h1>Titulo 1</h1>
+<h2>Titulo 2</2>
+<h3>Titlulo 3</3>
+```
+
+### Párrafos
+
+Los párrafos HTML se defienen con la etiqueta `<p>`
+
+```
+<p>Parrafo numero 1</p>
+<p>Parrafo numero 2</p>
+```
+
+### Enlaces
+
+Los enlaces en HTML se son representados por la etiqueta `<a>`.
+
+En esta etiqueta el link del vinculo se especifica en el atributo `href`. No te preocupes pr entender ahora mismo que es un atributo, lo veremos en detalle mas adelante. Por ahora solo debemos entender, que estos permiten proporcionar informacion adicional a los elementos.
+
+```
+<a href="https://github.com/NAP6/Curso-Desarrollo-Web">Curso de desarrollo web</a>
+```
+
+### Imagenes
+
+Las imagenes en Html se definen con la etiqueta `<img>` y sus atributos mas importantes:
+
+- **src:** El origen del archivo.
+- **alt:** El texto alternativo, en caso de no poder cargar la imagen.
+- **width:** El ancho de la imagen.
+- **height:** El alto de la imagen.
+
+```
+<img src="imagen.jpg" alt="Mi Imagen" width="104" height="142">
+```
+
+### Texto Importante
+
+El texto con una fuerte importancia se define con la etiqueta `<strong>`, y su contenido es tipicametne desplegado en negrita.
+
+```
+<p>En este texto lo <strong>importante</strong> es que se entienda</p>
+```
+
+### Tablas
+
+Este es un elemento HTML un tanto mas complejo que los anteriores, y lo veremos mas a profundidad en el futuro. Pero para que seas capaz de empezar a utilizarlo veremos sus componentes basicos.
+
+Una tabla en html esta compusta por 3 etiquetas basicas:
+- `<table>`: que define la tabla.
+- `<tr>`: Que define una fila.
+- `<td>`: Que define una celda de la tabla.
+
+A continuancion podemos ver un ejemplo:
+
+```
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Nombre</th>
+    <th>Telefono</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Maria</td>
+    <td>0987457621</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Francisco</td>
+    <td>0986354729</td>
+  </tr>
+</table>
+```
