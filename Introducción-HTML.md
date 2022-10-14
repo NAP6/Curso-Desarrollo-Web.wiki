@@ -101,8 +101,8 @@ En esta lógica `<h1>` representa el título más grande, y `<h6>` el más peque
 
 ```
 <h1>Título 1</h1>
-<h2>Título 2</2>
-<h3>Títlulo 3</3>
+<h2>Título 2</h2>
+<h3>Títlulo 3</h3>
 ```
 
 ### Párrafos
