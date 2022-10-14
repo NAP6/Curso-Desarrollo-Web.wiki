@@ -50,7 +50,7 @@ Un elemento HTML se define mediante una etiqueta de inicio, algo de contenido y 
 | Tag de apertura | Contenido| Tag de cierre |
 |-----------------|:--------:|--------------:|
 | `<h1>`          |  Titulo  |       `</h1>` |
-| `<p>`           |  Parrafo |         `<p>` |
+| `<p>`           |  Parrafo |         `</p>` |
 | `<br>`          |   Nada   |          Nada |
 
 > **Nota:** Algunos elementos HTML no tienen contenido (como el elemento `<br>`). Estos elementos se denominan elementos vacíos. ¡Los elementos vacíos no tienen una etiqueta final!
